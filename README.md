@@ -169,6 +169,5 @@ This project demonstrates a practical approach to connecting digital tools and a
 
 **Created by Cindy Swigelaar**
 
-Independent Business Operations & Digital Solutions Provider
 
 
