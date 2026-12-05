@@ -175,11 +175,11 @@ The workflow was tested successfully using a fictional supplier record. The emai
 
 **Supplier Automation Workflow**
 
-![Supplier Automation Workflow](supplier_automation_workflow.png)
+![Supplier Automation Workflow](supplier_automation_workflow_make.png)
 
 **Supplier Overdue Filter**
 
-![Supplier Overdue Filter](supplier_overdue_filter.png)
+![Supplier Overdue Filter](supplier_overdue_filter_make.png)
 
 **Supplier Email Alert**
 
