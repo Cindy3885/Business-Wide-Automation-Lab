@@ -15,7 +15,7 @@ The system covers six operational areas:
 - HR administration.
 - Project coordination.
 
-The project demonstrates how accessible digital tools can be connected to reduce repetitive administration, improve information management, support communication and create more consistent business processes.
+The project demonstrates how accessible digital tools can reduce repetitive administration, improve information management, support communication and create more consistent business processes.
 
 ## Business Scenario
 
@@ -34,12 +34,14 @@ The system addresses common operational requirements, including:
 ## Technologies Used
 
 - **Google Forms** – Customer enquiry capture.
-- **Google Sheets** – Centralised business registers and information management.
+- **Google Sheets** – Business registers and information management.
 - **Google Apps Script** – Custom workflow automation and business logic.
 - **Make** – Visual automation workflows connecting Google Sheets and Gmail.
 - **Gmail** – Automated email notifications.
 - **JavaScript** – Automation scripting.
 - **GitHub** – Source code management and project documentation.
+
+---
 
 ## Automated Workflows
 
@@ -54,7 +56,9 @@ The form collects:
 - Email address.
 - Enquiry details.
 
-[Google Enquiry Form](google_form.png)
+**Google Enquiry Form**
+
+![Google Enquiry Form](google_form.png)
 
 #### Automatic Enquiry Registration
 
@@ -69,9 +73,13 @@ When a new form response is submitted, Google Apps Script automatically:
 - Calculates a follow-up date two days after receipt.
 - Marks the original form response as Processed.
 
-[Enquiries Register](enquiries_1.png)
+**Enquiries Register**
 
-[Enquiries Register – Additional View](enquiries_2.png)
+![Enquiries Register](enquiries_1.png)
+
+**Enquiries Register – Additional View**
+
+![Enquiries Register Additional View](enquiries_2.png)
 
 #### Automatic Follow-up Task Creation
 
@@ -89,7 +97,9 @@ Each task includes:
 
 New follow-up tasks are automatically assigned a Pending status.
 
-[Follow-up Register](follow_ups_1.png)
+**Follow-up Register**
+
+![Follow-up Register](follow_ups_1.png)
 
 #### Follow-up Status Monitoring
 
@@ -108,7 +118,9 @@ The monitoring function was tested manually using past and future follow-up date
 
 An installed Google Apps Script form-submit trigger automatically runs the enquiry-processing workflow whenever a new Google Form response is received.
 
-[Apps Script Trigger Configuration](triggers.png)
+**Apps Script Trigger Configuration**
+
+![Apps Script Trigger Configuration](triggers.png)
 
 #### Apps Script Implementation
 
@@ -123,7 +135,11 @@ The script contains:
 - `checkFollowUps()` – Checks follow-up dates and updates task statuses.
 - `checkSupplierFollowUps()` – Checks supplier response dates and updates supplier follow-up statuses.
 
-[Google Apps Script Code](code_gs.png)
+**Google Apps Script Implementation**
+
+![Google Apps Script Code](code_gs.png)
+
+---
 
 ### 2. Supplier Administration – Supplier Follow-up Alerts
 
@@ -153,13 +169,23 @@ The workflow:
 
 The workflow was tested successfully using a fictional supplier record. The email notification was received and the Alert Sent field was updated.
 
-[Supplier Register](supplier_register.png)
+**Supplier Register**
 
-[Supplier Automation Workflow](supplier_automation_workflow.png)
+![Supplier Register](supplier_register.png)
 
-[Supplier Overdue Filter](supplier_overdue_filter.png)
+**Supplier Automation Workflow**
 
-[Supplier Email Alert](supplier_email_alert.png)
+![Supplier Automation Workflow](supplier_automation_workflow.png)
+
+**Supplier Overdue Filter**
+
+![Supplier Overdue Filter](supplier_overdue_filter.png)
+
+**Supplier Email Alert**
+
+![Supplier Email Alert](supplier_email_alert.png)
+
+---
 
 ### 3. Purchasing Administration – Purchase Approval Notifications
 
@@ -187,13 +213,21 @@ The workflow:
 2. Sends an email notification containing the purchase request details.
 3. Updates the Purchasing register to record that the notification was sent.
 
-The test demonstrated how management can be notified when a purchase request requires review.
+The demonstration shows how management can be notified when a purchase request requires review.
 
-[Purchase Approval Register](purchase_approval_register.png)
+**Purchase Approval Register**
 
-[Purchase Approval Make Workflow](purchase_approval_make.png)
+![Purchase Approval Register](purchase_approval_register.png)
 
-[Purchase Approval Email](purchase_approval_email.png)
+**Purchase Approval Make Workflow**
+
+![Purchase Approval Workflow](purchase_approval_make.png)
+
+**Purchase Approval Email**
+
+![Purchase Approval Email](purchase_approval_email.png)
+
+---
 
 ### 4. Finance Administration – Expense Submission Notifications
 
@@ -222,11 +256,19 @@ The workflow:
 
 The demonstration shows how expense submissions can be brought to the attention of finance personnel without manually checking the spreadsheet.
 
-[Expense Register](expense_register.png)
+**Expense Register**
 
-[Expense Automation Workflow](expense_workflow_make.png)
+![Expense Register](expense_register.png)
 
-[Expense Submission Email](expense_submission_email.png)
+**Expense Automation Workflow**
+
+![Expense Automation Workflow](expense_workflow_make.png)
+
+**Expense Submission Email**
+
+![Expense Submission Email](expense_submission_email.png)
+
+---
 
 ### 5. HR Administration – Employee Onboarding Notifications
 
@@ -256,11 +298,19 @@ The workflow:
 
 The email notification highlights onboarding requirements and outstanding employee documents.
 
-[HR Onboarding Register](hr_register.png)
+**HR Onboarding Register**
 
-[HR Onboarding Make Workflow](hr_workflow_make.png)
+![HR Onboarding Register](hr_register.png)
 
-[HR Onboarding Email](hr_email.png)
+**HR Onboarding Make Workflow**
+
+![HR Onboarding Workflow](hr_workflow_make.png)
+
+**HR Onboarding Email**
+
+![HR Onboarding Email](hr_email.png)
+
+---
 
 ### 6. Project Coordination – Overdue Task Alerts
 
@@ -289,11 +339,19 @@ The workflow:
 
 This demonstrates how overdue work can be identified and brought to the attention of the responsible personnel.
 
-[Project Tasks Register](project_tasks_register.png)
+**Project Tasks Register**
 
-[Project Task Make Workflow](tasks_workflow_make.png)
+![Project Tasks Register](project_tasks_register.png)
 
-[Overdue Task Email Alert](tasks_email.png)
+**Project Task Make Workflow**
+
+![Project Task Workflow](tasks_workflow_make.png)
+
+**Overdue Task Email Alert**
+
+![Overdue Task Email](tasks_email.png)
+
+---
 
 ## How the Make Automations Work
 
