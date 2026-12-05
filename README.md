@@ -99,7 +99,7 @@ New follow-up tasks are automatically assigned a Pending status.
 
 **Follow-up Register**
 
-![Follow-up Register](follow_ups_1.png)
+![Follow-up Register](followups_1.png)
 
 #### Follow-up Status Monitoring
 
