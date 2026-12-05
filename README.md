@@ -361,6 +361,8 @@ The five Make demonstrations use a consistent three-stage workflow:
 2. **Gmail – Send an Email:** Sends a notification using information retrieved from the spreadsheet.
 3. **Google Sheets – Update a Row:** Updates the corresponding record to indicate that the notification was sent.
 
+![All Automations](all_automations.png)
+
 The workflows demonstrate the use of:
 
 - Spreadsheet connections.
